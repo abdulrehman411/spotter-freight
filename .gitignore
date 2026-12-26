@@ -1,0 +1,17 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local scratch work
+.scratch/
+
+# Assessment brief 
+freight-rate-ml-assessment-1-.pdf
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
